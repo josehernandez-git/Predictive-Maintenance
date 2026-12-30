@@ -1,0 +1,91 @@
+{
+  "subset": "FD004",
+  "engines": 174,
+  "repeats": 8,
+  "rows": [
+    {
+      "failed": 3,
+      "data": "failed engines and survivors",
+      "average_precision": 0.8237258114589161,
+      "ap_sd": 0.01725135037208889,
+      "brier": 0.0637552979066486
+    },
+    {
+      "failed": 3,
+      "data": "failed engines only",
+      "average_precision": 0.8383256714861463,
+      "ap_sd": 0.0534945029739822,
+      "brier": 0.049084382884598377
+    },
+    {
+      "failed": 5,
+      "data": "failed engines and survivors",
+      "average_precision": 0.8609514653154711,
+      "ap_sd": 0.022832785122188563,
+      "brier": 0.04370636226861903
+    },
+    {
+      "failed": 5,
+      "data": "failed engines only",
+      "average_precision": 0.8756527228676072,
+      "ap_sd": 0.018960555423937153,
+      "brier": 0.03754119176075071
+    },
+    {
+      "failed": 10,
+      "data": "failed engines and survivors",
+      "average_precision": 0.8886902174675582,
+      "ap_sd": 0.016437163916667538,
+      "brier": 0.0364928162062742
+    },
+    {
+      "failed": 10,
+      "data": "failed engines only",
+      "average_precision": 0.8988964914195142,
+      "ap_sd": 0.012211179369155743,
+      "brier": 0.03370719869007484
+    },
+    {
+      "failed": 20,
+      "data": "failed engines and survivors",
+      "average_precision": 0.9079444673235796,
+      "ap_sd": 0.015123259055552004,
+      "brier": 0.029634651250149968
+    },
+    {
+      "failed": 20,
+      "data": "failed engines only",
+      "average_precision": 0.9069208797689807,
+      "ap_sd": 0.014533852390545977,
+      "brier": 0.02872126599337785
+    },
+    {
+      "failed": 50,
+      "data": "failed engines and survivors",
+      "average_precision": 0.9349446757690171,
+      "ap_sd": 0.007922097369451037,
+      "brier": 0.023643462571863703
+    },
+    {
+      "failed": 50,
+      "data": "failed engines only",
+      "average_precision": 0.9256005439157604,
+      "ap_sd": 0.013439520173245978,
+      "brier": 0.02384188400620852
+    },
+    {
+      "failed": 100,
+      "data": "failed engines and survivors",
+      "average_precision": 0.9418790107648607,
+      "ap_sd": 0.00475462635263641,
+      "brier": 0.02082194226553071
+    },
+    {
+      "failed": 100,
+      "data": "failed engines only",
+      "average_precision": 0.9393145047688686,
+      "ap_sd": 0.0034003758783749663,
+      "brier": 0.02117377924053674
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "FD001": {
+    "all features": 10.359546012185632,
+    "without engine age": 12.359252249963054,
+    "without drift from own baseline": 14.477767695971224,
+    "5-cycle averages only": 18.843695027830638,
+    "engine age only": 26.966436005697624
+  },
+  "FD002": {
+    "all features": 10.805708350219446,
+    "without engine age": 13.66680460853034,
+    "without drift from own baseline": 15.468345065408897,
+    "5-cycle averages only": 18.878668177980924,
+    "engine age only": 27.864192383432933
+  },
+  "FD003": {
+    "all features": 9.21466310660161,
+    "without engine age": 11.60160336304438,
+    "without drift from own baseline": 12.199581091474052,
+    "5-cycle averages only": 16.552428277678636,
+    "engine age only": 33.49081669133462
+  },
+  "FD004": {
+    "all features": 11.037878785901759,
+    "without engine age": 13.38847864957493,
+    "without drift from own baseline": 14.734102369714176,
+    "5-cycle averages only": 17.860847819367297,
+    "engine age only": 32.3510796237862
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "FD001": {
+    "cv_rmse": {
+      "ridge": 17.906958875474118,
+      "boosting": 10.359546012185632
+    },
+    "chosen_model": "boosting",
+    "policy": {
+      "alert_threshold": 24,
+      "fixed_interval": 125
+    },
+    "anomaly_holdout": {
+      "engines": 30,
+      "detected": 30,
+      "early_alarms": 2,
+      "median_lead_cycles": 84.0,
+      "detected_10_or_more_cycles_ahead": 30
+    },
+    "test": {
+      "engines": 100,
+      "rmse": 12.10609407359351,
+      "rmse_capped": 10.928839988623265,
+      "rmse_guess_mean": 43.06703554245684,
+      "nasa_score": 201.97680948248566,
+      "interval_covered": 90,
+      "interval_mean_width": 39.70722516057985,
+      "interval_covered_near_failure": 22,
+      "predicted_near_failure": 23,
+      "failing_within_30": 25,
+      "flagged": 26,
+      "caught": 24,
+      "average_precision": 0.9892315655359135
+    }
+  },
+  "FD002": {
+    "cv_rmse": {
+      "ridge": 16.973122160319132,
+      "boosting": 10.805708350219446
+    },
+    "chosen_model": "boosting",
+    "policy": {
+      "alert_threshold": 20,
+      "fixed_interval": 135
+    },
+    "anomaly_holdout": {
+      "engines": 78,
+      "detected": 78,
+      "early_alarms": 3,
+      "median_lead_cycles": 67.0,
+      "detected_10_or_more_cycles_ahead": 78
+    },
+    "test": {
+      "engines": 259,
+      "rmse": 23.520126807085045,
+      "rmse_capped": 10.99411361026588,
+      "rmse_guess_mean": 54.0829823871006,
+      "nasa_score": 5380.361580984383,
+      "interval_covered": 235,
+      "interval_mean_width": 34.104415159062064,
+      "interval_covered_near_failure": 59,
+      "predicted_near_failure": 62,
+      "failing_within_30": 61,
+      "flagged": 63,
+      "caught": 61,
+      "average_precision": 0.9989507525202924
+    }
+  },
+  "FD003": {
+    "cv_rmse": {
+      "ridge": 15.179327320331431,
+      "boosting": 9.21466310660161
+    },
+    "chosen_model": "boosting",
+    "policy": {
+      "alert_threshold": 20,
+      "fixed_interval": 160
+    },
+    "anomaly_holdout": {
+      "engines": 30,
+      "detected": 30,
+      "early_alarms": 1,
+      "median_lead_cycles": 39.0,
+      "detected_10_or_more_cycles_ahead": 27
+    },
+    "test": {
+      "engines": 100,
+      "rmse": 12.171400871086917,
+      "rmse_capped": 10.407589039689581,
+      "rmse_guess_mean": 45.06954844096662,
+      "nasa_score": 262.0857170956855,
+      "interval_covered": 88,
+      "interval_mean_width": 34.93932177635422,
+      "interval_covered_near_failure": 18,
+      "predicted_near_failure": 18,
+      "failing_within_30": 20,
+      "flagged": 20,
+      "caught": 19,
+      "average_precision": 0.9954545454545456
+    }
+  },
+  "FD004": {
+    "cv_rmse": {
+      "ridge": 16.357200449455732,
+      "boosting": 11.037878785901759
+    },
+    "chosen_model": "boosting",
+    "policy": {
+      "alert_threshold": 26,
+      "fixed_interval": 145
+    },
+    "anomaly_holdout": {
+      "engines": 75,
+      "detected": 75,
+      "early_alarms": 6,
+      "median_lead_cycles": 73.0,
+      "detected_10_or_more_cycles_ahead": 75
+    },
+    "test": {
+      "engines": 248,
+      "rmse": 24.37052121549831,
+      "rmse_capped": 12.062016915137372,
+      "rmse_guess_mean": 54.90195429215725,
+      "nasa_score": 3437.2689369538525,
+      "interval_covered": 228,
+      "interval_mean_width": 38.654364314915874,
+      "interval_covered_near_failure": 49,
+      "predicted_near_failure": 50,
+      "failing_within_30": 53,
+      "flagged": 54,
+      "caught": 50,
+      "average_precision": 0.9860307191489361
+    }
+  },
+  "overall": {
+    "policies": {
+      "run_to_failure": {
+        "cost_per_1000_cycles": 2218149.2512444546,
+        "in_service_failures": 213,
+        "engines": 213,
+        "share_of_life_used": 1.0
+      },
+      "fixed_interval": {
+        "cost_per_1000_cycles": 791874.1020414982,
+        "in_service_failures": 6,
+        "engines": 213,
+        "share_of_life_used": 0.6233520088309417
+      },
+      "predictive": {
+        "cost_per_1000_cycles": 473923.1043075828,
+        "in_service_failures": 0,
+        "engines": 213,
+        "share_of_life_used": 0.9360798117176597
+      },
+      "perfect_foresight": {
+        "cost_per_1000_cycles": 445606.6945606695,
+        "in_service_failures": 0,
+        "engines": 213,
+        "share_of_life_used": 0.995563701497511
+      }
+    },
+    "saving_vs_run_to_failure": [
+      0.7863430046279815,
+      0.7842360689458555,
+      0.7878985886131963
+    ],
+    "saving_vs_fixed_interval": [
+      0.4015171059568926,
+      0.3538782076973108,
+      0.44818213407254137
+    ],
+    "test_engines": 707,
+    "test_failing_within_30": 159,
+    "test_flagged": 163,
+    "test_caught": 154,
+    "interval_nominal": 0.9,
+    "interval_coverage": 0.9066478076379066,
+    "interval_covered_near_failure": 148,
+    "predicted_near_failure": 153,
+    "anomaly": {
+      "engines": 213,
+      "detected": 213,
+      "early_alarms": 12,
+      "detected_10_or_more_cycles_ahead": 210
+    },
+    "horizon": 30
+  },
+  "sensitivity": [
+    {
+      "unplanned_to_planned": 2,
+      "saving_vs_fixed_interval": [
+        0.3208813346978653,
+        0.2908275342421693,
+        0.35045019090794743
+      ]
+    },
+    {
+      "unplanned_to_planned": 3,
+      "saving_vs_fixed_interval": [
+        0.3386420105429271,
+        0.29643111683667067,
+        0.38007414047524807
+      ]
+    },
+    {
+      "unplanned_to_planned": 5,
+      "saving_vs_fixed_interval": [
+        0.4015171059568926,
+        0.3538782076973108,
+        0.44818213407254137
+      ]
+    },
+    {
+      "unplanned_to_planned": 10,
+      "saving_vs_fixed_interval": [
+        0.39758365966536136,
+        0.3744062952665381,
+        0.41976948771575173
+      ]
+    }
+  ],
+  "scheduling": {
+    "fleets": 400,
+    "engines_per_fleet": 60,
+    "slots": 24,
+    "tuned": {
+      "urgent_first": 95,
+      "reachable_first": 100,
+      "just_in_time": 12
+    },
+    "plans": {
+      "just_in_time": {
+        "excess_cost": 3993449.3973973263,
+        "failures": 9.6975,
+        "visits": 16.6725
+      },
+      "no_visits": {
+        "excess_cost": 8964000.0,
+        "failures": 22.41,
+        "visits": 0.0
+      },
+      "optimized": {
+        "excess_cost": 2863862.264789134,
+        "failures": 6.7275,
+        "visits": 23.87
+      },
+      "perfect_foresight": {
+        "excess_cost": 1805747.6901714345,
+        "failures": 4.4225,
+        "visits": 21.6175
+      },
+      "reachable_first": {
+        "excess_cost": 3125838.214088619,
+        "failures": 7.415,
+        "visits": 23.4075
+      },
+      "urgent_first": {
+        "excess_cost": 5892526.391682837,
+        "failures": 14.5625,
+        "visits": 23.74
+      }
+    },
+    "saving_vs_urgent_first": 0.513983973184845,
+    "fleets_better_than_urgent_first": 0.945,
+    "saving_vs_reachable_first": 0.0838098235918675,
+    "fleets_better_than_reachable_first": 0.595,
+    "saving_vs_just_in_time": 0.28286000902988395,
+    "fleets_better_than_just_in_time": 0.96
+  }
+}
